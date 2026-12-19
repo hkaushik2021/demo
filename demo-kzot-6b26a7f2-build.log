@@ -1,0 +1,193 @@
+build-image version: 68138673d9c15dfacf49b185c032f01630de8210 (noble-new-builds)
+buildbot version: 5fbc910911ab627bd228c3352e36f2ec53c5455e
+Fetching cached dependencies
+Failed to fetch cache, continuing with build
+Starting to prepare the repo for build
+No cached dependencies found. Cloning fresh repo
+git clone --filter=blob:none https://github.com/hkaushik2021/demo
+Preparing Git Reference refs/heads/main
+Custom build path detected. Proceeding with the specified path: 'shop'
+Custom publish path detected. Proceeding with the specified path: 'shop'
+Installing dependencies
+mise by @jdx – installing 1 tool
+mise ⇢ python@3.14.3  5ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 7ms
+mise ~/.config/mise/config.toml tools: python@3.14.3
+mise by @jdx – installing 1 tool
+mise ⇢ ruby@3.4.13  3ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 5ms
+mise ~/.config/mise/config.toml tools: ruby@3.4.13
+mise by @jdx – installing 1 tool
+mise ⇢ go@1.26.2  5ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 6ms
+mise ~/.config/mise/config.toml tools: go@1.26.2
+v22.24.0 is already installed.
+Now using node v22.24.0 (npm v10.9.9)
+Enabling Node.js Corepack
+No npm workspaces detected
+Installing npm packages using npm version 10.9.9
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: eslint-plugin-import@2.32.0
+npm warn Found: eslint@10.17.0
+npm warn node_modules/eslint
+npm warn   dev eslint@"^10" from the root project
+npm warn   10 more (@eslint-community/eslint-utils, ...)
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer eslint@"^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9" from eslint-plugin-import@2.32.0
+npm warn node_modules/eslint-config-next/node_modules/eslint-plugin-import
+npm warn   eslint-plugin-import@"^2.32.0" from eslint-config-next@16.5.3
+npm warn   node_modules/eslint-config-next
+npm warn   1 more (eslint-import-resolver-typescript)
+npm warn
+npm warn Conflicting peer dependency: eslint@9.39.5
+npm warn node_modules/eslint
+npm warn   peer eslint@"^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9" from eslint-plugin-import@2.32.0
+npm warn   node_modules/eslint-config-next/node_modules/eslint-plugin-import
+npm warn     eslint-plugin-import@"^2.32.0" from eslint-config-next@16.5.3
+npm warn     node_modules/eslint-config-next
+npm warn     1 more (eslint-import-resolver-typescript)
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: eslint-plugin-jsx-a11y@6.10.2
+npm warn Found: eslint@10.17.0
+npm warn node_modules/eslint
+npm warn   dev eslint@"^10" from the root project
+npm warn   10 more (@eslint-community/eslint-utils, ...)
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer eslint@"^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9" from eslint-plugin-jsx-a11y@6.10.2
+npm warn node_modules/eslint-config-next/node_modules/eslint-plugin-jsx-a11y
+npm warn   eslint-plugin-jsx-a11y@"^6.10.0" from eslint-config-next@16.5.3
+npm warn   node_modules/eslint-config-next
+npm warn
+npm warn Conflicting peer dependency: eslint@9.39.5
+npm warn node_modules/eslint
+npm warn   peer eslint@"^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9" from eslint-plugin-jsx-a11y@6.10.2
+npm warn   node_modules/eslint-config-next/node_modules/eslint-plugin-jsx-a11y
+npm warn     eslint-plugin-jsx-a11y@"^6.10.0" from eslint-config-next@16.5.3
+npm warn     node_modules/eslint-config-next
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: eslint-plugin-react@7.37.5
+npm warn Found: eslint@10.17.0
+npm warn node_modules/eslint
+npm warn   dev eslint@"^10" from the root project
+npm warn   10 more (@eslint-community/eslint-utils, ...)
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer eslint@"^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7" from eslint-plugin-react@7.37.5
+npm warn node_modules/eslint-config-next/node_modules/eslint-plugin-react
+npm warn   eslint-plugin-react@"^7.37.0" from eslint-config-next@16.5.3
+npm warn   node_modules/eslint-config-next
+npm warn
+npm warn Conflicting peer dependency: eslint@9.39.5
+npm warn node_modules/eslint
+npm warn   peer eslint@"^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7" from eslint-plugin-react@7.37.5
+npm warn   node_modules/eslint-config-next/node_modules/eslint-plugin-react
+npm warn     eslint-plugin-react@"^7.37.0" from eslint-config-next@16.5.3
+npm warn     node_modules/eslint-config-next
+added 353 packages in 7s
+npm packages installed
+Successfully installed dependencies
+Detected 1 framework(s)
+"next" at version "16.5.3"
+Starting build script
+Section completed: initializing
+​
+Netlify Build                                                 
+────────────────────────────────────────────────────────────────
+​
+❯ Version
+  @netlify/build 37.11.1
+​
+❯ Flags
+  accountId: 6b26a3b32aeeb949ec0c9793
+  baseRelDir: true
+  buildId: 6b26a7f2f785f337bf8c22ce
+  deployId: 6b26a7f2f785f337bf8c22d0
+  serverDistDir: /tmp/server-6b26a7f2f785f337bf8c22d0
+​
+❯ Current directory
+  /opt/build/repo/shop
+​
+❯ Config file
+  /opt/build/repo/netlify.toml
+​
+❯ Context
+  production
+​
+❯ Using Next.js Runtime - v5.16.12
+​
+@netlify/plugin-nextjs (onPreBuild event)                     
+────────────────────────────────────────────────────────────────
+​
+No Next.js cache to restore
+​
+(@netlify/plugin-nextjs onPreBuild completed in 11ms)
+​
+build.command from netlify.toml                               
+────────────────────────────────────────────────────────────────
+​
+$ npm run build
+> shop@0.1.0 build
+> next build
+▲ Next.js 16.5.3 (Turbopack)
+✓ Running next.config.ts took 32ms
+⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+- Cache Components enabled
+- Partial Prefetching enabled
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.4s
+  Running TypeScript ...
+  Finished TypeScript in 2.6s ...
+  Collecting page data using 2 workers ...
+  Generating static pages using 2 workers (0/9) ...
+  Generating static pages using 2 workers (2/9)
+  Generating static pages using 2 workers (4/9)
+Failed during stage 'building site': Build script returned non-zero exit code: 2
+  Generating static pages using 2 workers (6/9)
+✓ Generating static pages using 2 workers (9/9) in 265ms
+  Finalizing page optimization ...
+Route (app)                Revalidate  Expire
+┌ ○ /                              5m      1y
+├ ○ /_not-found
+├ ○ /cart                          5m      1y
+├ ○ /manifest.webmanifest
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+└ ○ /test                          5m      1y
+○  (Static)  prerendered as static content
+​
+(build.command completed in 7.5s)
+​
+Plugin "@netlify/plugin-nextjs" failed                        
+────────────────────────────────────────────────────────────────
+​
+  Error message
+  Error: Your publish directory cannot be the same as the base directory of your site. Please check your build settings
+​
+  Plugin details
+  Package:        @netlify/plugin-nextjs
+  Version:        5.16.12
+  Repository:     git+https://github.com/opennextjs/opennextjs-netlify.git
+  npm link:       https://www.npmjs.com/package/@netlify/plugin-nextjs
+  Report issues:  https://github.com/opennextjs/opennextjs-netlify/issues
+​
+  Error location
+  In "onBuild" event in "@netlify/plugin-nextjs" from netlify.toml
+​
+  Resolved config
+  build:
+    base: /opt/build/repo/shop
+    command: npm run build
+    commandOrigin: config
+    environment:
+      - NODE_VERSION
+    publish: /opt/build/repo/shop
+    publishOrigin: default
+  plugins:
+    - inputs: {}
+      origin: config
+      package: "@netlify/plugin-nextjs"
+Build failed due to a user error: Build script returned non-zero exit code: 2
+Failing build: Failed to build site
+Finished processing build request in 22.87s
