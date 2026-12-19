@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cart and checkout</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0;font-family:'Inter',system-ui,sans-serif;color:#2A1A22}
+a{color:#5B1F3A}a:hover{color:#3C1226}
+</style>
+</helmet>
+<div style="background:#FBF7F4;min-height:1160px;display:flex;flex-direction:column">
+
+<header style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px 64px;border-bottom:1px solid #E6DAD3">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none">
+<svg width="56" height="56" viewBox="0 0 100 100" role="img" aria-label="Yashodanandan Poshak Bhandar logo"><circle cx="50" cy="50" r="50" fill="#5B1F3A"/><circle cx="50" cy="50" r="46" fill="none" stroke="#E8B84A" stroke-width="1.2"/><path d="M40 62 Q31 68 34 74" fill="none" stroke="#3F6FB5" stroke-width="5" stroke-linecap="round"/><g transform="translate(0,-4)"><path d="M24 76 Q24 91 32 91 Q40 91 40 76 Z" fill="#8A4B2A"/><ellipse cx="32" cy="76" rx="8" ry="2.4" fill="#B86B3A"/><ellipse cx="32" cy="74.5" rx="5" ry="3" fill="#FFF3D0"/></g><ellipse cx="50" cy="67" rx="12" ry="10" fill="#3F6FB5"/><path d="M38 71 Q50 77 62 71 L66 87 Q50 93 34 87 Z" fill="#E8B84A"/><path d="M42 57 Q50 64 58 57" fill="none" stroke="#E8B84A" stroke-width="1.4" stroke-linecap="round"/><path d="M60 63 Q67 59 62 52" fill="none" stroke="#3F6FB5" stroke-width="5" stroke-linecap="round"/><path d="M50 27 Q54 17 51 10" fill="none" stroke="#E8B84A" stroke-width="1.2" stroke-linecap="round"/><ellipse cx="51" cy="8.5" rx="3.4" ry="5" fill="#1F8A8A"/><ellipse cx="51" cy="8.5" rx="1.5" ry="2.4" fill="#2A4AA0"/><circle cx="50" cy="40" r="14" fill="#3F6FB5"/><path d="M37 35 Q50 22 63 35 L61 38 Q50 29 39 38 Z" fill="#E8B84A"/><path d="M48 33 Q50 36 52 33" fill="none" stroke="#E8B84A" stroke-width="1.2" stroke-linecap="round"/><ellipse cx="45" cy="41" rx="1.8" ry="1.2" fill="#FBF1E4"/><ellipse cx="55" cy="41" rx="1.8" ry="1.2" fill="#FBF1E4"/><circle cx="45" cy="41" r="0.8" fill="#1C1C1C"/><circle cx="55" cy="41" r="0.8" fill="#1C1C1C"/><path d="M44 47 Q48 50 51 47" fill="none" stroke="#FBF1E4" stroke-width="1.2" stroke-linecap="round"/><circle cx="57" cy="48.5" r="4" fill="#FFF3D0"/><circle cx="55.8" cy="47.2" r="1.2" fill="#FFFFFF"/><ellipse cx="62" cy="52" rx="4" ry="3.2" fill="#3F6FB5"/></svg>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Playfair Display',serif;font-size:24px;font-weight:600;color:#5B1F3A;line-height:1.05">Yashodanandan</span><span style="font-size:11px;font-weight:500;letter-spacing:0.26em;text-transform:uppercase;color:#4A3540">Poshak Bhandar</span></div>
+</a>
+<a href="Main.dc.html" style="font-size:15px;text-decoration:none;min-height:44px;display:flex;align-items:center">Continue shopping</a>
+</header>
+
+<main style="padding:40px 64px 64px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+
+<section style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<h1 style="margin:0;font-family:'Playfair Display',serif;font-size:36px;font-weight:500">Your cart</h1>
+
+<div style="display:flex;gap:16px;align-items:center;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:8px;padding:16px">
+<div data-picture-slot style="width:80px;aspect-ratio:3 / 4;background:#EADDD6;color:#5A4650;display:flex;align-items:center;justify-content:center;font-size:12px;border-radius:6px;flex:none">Photo</div>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+<div style="font-size:16px;font-weight:500">[DRESS NAME]</div>
+<div style="font-size:14px;color:#5A4650">Size: [SIZE]</div>
+</div>
+<div style="display:flex;align-items:center;gap:8px">
+<button aria-label="Decrease quantity" style="width:44px;height:44px;border:1px solid #D4C4BB;background:#FFFFFF;border-radius:8px;font-size:18px;font-family:inherit;color:#2A1A22">−</button>
+<span style="min-width:20px;text-align:center">1</span>
+<button aria-label="Increase quantity" style="width:44px;height:44px;border:1px solid #D4C4BB;background:#FFFFFF;border-radius:8px;font-size:18px;font-family:inherit;color:#2A1A22">+</button>
+</div>
+<div style="width:110px;text-align:right;font-weight:600">[PRICE]</div>
+</div>
+
+<div style="display:flex;gap:16px;align-items:center;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:8px;padding:16px">
+<div data-picture-slot style="width:80px;aspect-ratio:3 / 4;background:#E3D3CB;color:#5A4650;display:flex;align-items:center;justify-content:center;font-size:12px;border-radius:6px;flex:none">Photo</div>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+<div style="font-size:16px;font-weight:500">[DRESS NAME]</div>
+<div style="font-size:14px;color:#5A4650">Size: [SIZE] · 20% off applied</div>
+</div>
+<div style="display:flex;align-items:center;gap:8px">
+<button aria-label="Decrease quantity" style="width:44px;height:44px;border:1px solid #D4C4BB;background:#FFFFFF;border-radius:8px;font-size:18px;font-family:inherit;color:#2A1A22">−</button>
+<span style="min-width:20px;text-align:center">2</span>
+<button aria-label="Increase quantity" style="width:44px;height:44px;border:1px solid #D4C4BB;background:#FFFFFF;border-radius:8px;font-size:18px;font-family:inherit;color:#2A1A22">+</button>
+</div>
+<div style="width:110px;text-align:right;font-weight:600">[PRICE]</div>
+</div>
+
+<div style="font-size:14px;color:#5A4650">Remove an item by setting its quantity to 0.</div>
+</section>
+
+<aside style="flex:1 1 380px;max-width:440px;background:#FFFFFF;border:1px solid #E6DAD3;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-family:'Playfair Display',serif;font-size:26px;font-weight:500">Checkout</h2>
+
+<div style="display:flex;flex-direction:column;gap:6px">
+<label for="nm" style="font-size:14px;font-weight:500">Your name</label>
+<input id="nm" type="text" placeholder="Full name" style="height:44px;box-sizing:border-box;border:1px solid #BFAEA5;border-radius:8px;padding:0 12px;font-size:15px;font-family:inherit">
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<label for="ph" style="font-size:14px;font-weight:500">Phone number</label>
+<input id="ph" type="tel" placeholder="Phone" style="height:44px;box-sizing:border-box;border:1px solid #BFAEA5;border-radius:8px;padding:0 12px;font-size:15px;font-family:inherit">
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<label for="ad" style="font-size:14px;font-weight:500">Delivery address</label>
+<textarea id="ad" rows="2" placeholder="House, street, city, pincode" style="box-sizing:border-box;border:1px solid #BFAEA5;border-radius:8px;padding:10px 12px;font-size:15px;font-family:inherit;resize:none"></textarea>
+</div>
+
+<fieldset style="border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px">
+<legend style="font-size:14px;font-weight:500;padding:0;margin-bottom:6px">Payment</legend>
+<label style="display:flex;gap:10px;align-items:flex-start;min-height:44px;padding:12px;border:2px solid #0B6B3A;border-radius:8px;background:#F1FAF4;font-size:15px"><input type="radio" name="pay" checked style="margin-top:3px"><span><span style="font-weight:600">Prepaid</span> · extra 5% off<br><span style="font-size:13px;color:#4A3540">UPI, card or bank transfer. We send payment details on WhatsApp.</span></span></label>
+<label style="display:flex;gap:10px;align-items:flex-start;min-height:44px;padding:12px;border:1px solid #BFAEA5;border-radius:8px;font-size:15px"><input type="radio" name="pay" style="margin-top:3px"><span><span style="font-weight:600">Cash on delivery</span><br><span style="font-size:13px;color:#4A3540">No extra discount.</span></span></label>
+</fieldset>
+
+<div style="border-top:1px solid #E6DAD3;padding-top:16px;display:flex;flex-direction:column;gap:8px;font-size:15px">
+<div style="display:flex;justify-content:space-between"><span>Subtotal (3 items)</span><span>[SUBTOTAL]</span></div>
+<div style="display:flex;justify-content:space-between"><span>Discount</span><span>−[DISCOUNT]</span></div>
+<div style="display:flex;justify-content:space-between;color:#0B6B3A;font-weight:500"><span>Prepaid extra 5% off</span><span>−[PREPAID DISCOUNT]</span></div>
+<div style="display:flex;justify-content:space-between;font-size:18px;font-weight:600"><span>Total</span><span>[TOTAL]</span></div>
+</div>
+
+<a href="WhatsApp.dc.html" style="display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;background:#0B6B3A;color:#FFFFFF;border-radius:10px;text-decoration:none;font-size:16px;font-weight:600">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-4.2A8 8 0 1 1 8.4 18.9L4 20z"/></svg>
+Checkout on WhatsApp
+</a>
+<p style="margin:0;font-size:13px;color:#5A4650;text-align:center">Opens WhatsApp with your full order ready to send. We confirm payment and delivery there.</p>
+<p style="margin:0;font-size:12px;color:#5A4650;text-align:center">Yashodanandan Poshak Bhandar, E/12-A, Durgapuri Chowk, Delhi – 110032<br>GSTIN: 07AAAAA0000A1Z5 (sample)</p>
+</aside>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
